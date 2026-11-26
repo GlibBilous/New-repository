@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Способи ідентифікації людини — Річний проєкт</title>
+  <meta name="description" content="Навчальний річний проєкт учня 11 класу на тему «Способи ідентифікації людини»: інтерактивні матеріали, бот, вебсайт та застосунок.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111111;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    header {
+      margin-bottom: 3.5rem;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border: 1.5px solid var(--fg);
+      padding: 0.25rem 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+    }
+
+    .description {
+      font-size: 1.125rem;
+      max-width: 680px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      border: 2px solid var(--fg);
+      padding: 1.75rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--fg);
+      background-color: var(--bg);
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      background-color: var(--fg);
+      color: var(--bg);
+      transform: translateY(-4px);
+      outline: none;
+    }
+
+    .card-number {
+      font-size: 0.875rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+    }
+
+    .card h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+    }
+
+    footer {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 1.5rem;
+      border-top: 1px solid var(--fg);
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="tag">Річний проєкт • 11 клас</span>
+      <h1>Способи ідентифікації людини</h1>
+      <p class="description">
+        Цей проєкт досліджує сучасні методи розпізнавання особистості — від традиційних документів до біометричних та цифрових технологій. У межах роботи проаналізовано надійність, переваги та ризики використання різних систем перевірки даних. Нижче представлено чотири практичні продукти, створені для закріплення та демонстрації результатів дослідження.
+      </p>
+    </header>
+
+    <section class="grid" aria-label="Складові проєкту">
+      <a href="#game" class="card">
+        <span class="card-number">01</span>
+        <div>
+          <h2>Гра</h2>
+          <p>Інтерактивний тренажер із розпізнавання методів ідентифікації та захисту даних.</p>
+        </div>
+      </a>
+
+      <a href="#bot" class="card">
+        <span class="card-number">02</span>
+        <div>
+          <h2>Бот</h2>
+          <p>Чат-помічник для швидкої перевірки знань і довідки про біометричні системи.</p>
+        </div>
+      </a>
+
+      <a href="#site" class="card">
+        <span class="card-number">03</span>
+        <div>
+          <h2>Сайт</h2>
+          <p>Інформаційний вебпортал із теоретичною базою, схемами та прикладами технологій.</p>
+        </div>
+      </a>
+
+      <a href="#app" class="card">
+        <span class="card-number">04</span>
+        <div>
+          <h2>Застосунок</h2>
+          <p>Демонстраційна програма для тестування базових алгоритмів автентифікації.</p>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    Річний навчальний проєкт • Інформатика • 11 клас
+  </footer>
+</body>
+</html>
